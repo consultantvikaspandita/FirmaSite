@@ -15,7 +15,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center gap-2">
             <h1 className="text-xl font-semibold text-foreground">
-              Enskild Firma
+              Vikas Pandita - Enskild Firma
             </h1>
           </div>
 
