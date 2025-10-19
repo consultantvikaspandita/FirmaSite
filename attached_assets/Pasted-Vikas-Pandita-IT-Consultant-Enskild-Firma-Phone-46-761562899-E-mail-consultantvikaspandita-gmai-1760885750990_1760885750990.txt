@@ -1,0 +1,84 @@
+Vikas Pandita – IT Consultant – Enskild Firma
+Phone +46 761562899 E-mail consultantvikaspandita@gmail.com
+Address: Södergatan 11B LGH 1202, Märsta
+(President Awardee and National Youth Awardee)
+Work Experience (5.5+ Years)
+5 x SolarWinds Certified Professional 3 x NetScout Certified – nGeniusOne(2x), nGeniusPulse
+Professional Summary: Experienced IT Professional with 5.5+ years of expertise in IT Operations, Infrastructure &
+Application Management, Enterprise Monitoring, and Observability. Skilled in implementing, optimizing, and managing
+end-to-end monitoring platforms, particularly SolarWinds, Dynatrace, NetScout, and Splunk. Adept in infrastructure
+performance management, system automation, and proactive monitoring of mission-critical systems. Proven ability to
+align monitoring solutions with business needs and deliver measurable improvements in system reliability and incident
+response. Experienced in leading cross-functional teams, managing Incident/Problem Processes, and optimizing IT
+Operations workflows to improve service delivery. Proven track record of driving system uptime, streamlining monitoring
+solutions, and supporting hybrid infrastructure in global enterprise environments.
+I also provide my services as an independent consultant through my Enskild Firma (F-skatt approved).
+Core Competencies:
+ IT Operations & Infrastructure Management: Windows/Linux, Compute, Storage, Backup, Exchange, Active
+Directory.
+ Enterprise Monitoring & Observability: SolarWinds HCO | Dynatrace | NetScout | Splunk |Grafana |Azure
+Monitor
+ Cloud Platforms & Virtualization: Azure (Fundamentals Certified), Basic AWS, VMware, Hyper-V
+ Automation & Scripting: PowerShell, Python, Ansible, SQL, SWQL
+ Containers & DevOps Tools: Docker, Kubernetes, Container, GitLab, CI/CD - Basic
+ Network Monitoring & Troubleshooting: SNMP, NetFlow, Wireshark, Firewall Basics
+ Incident, Problem & Change Management: ITIL Framework, ServiceNow Integration
+ AI Tools & AIOps: ChatGPT, Copilot, GitHub, AI-assisted monitoring & automation
+ Leadership & Team Collaboration: On-call Support, Cross-functional Coordination, Reporting & Dashboards
+_________________________________________________________________________________________
+Professional Experience: Tata Consultancy Services Limited July 2019 – June 2025
+Role: IT Operations, Observability & Monitoring Expert Location: Stockholm, Sweden
+ Led IT Operations & Monitoring across hybrid infrastructure (servers, databases, storage, virtualization, and
+networks) ensuring high availability and proactive incident prevention.
+ Designed and implemented end-to-end observability solutions using SolarWinds (Orion Platform), Dynatrace,
+NetScout, and Splunk, improving system uptime and reducing incident resolution time by 25%.
+ Spearheaded migration from legacy monitoring tools (SCOM, Nimsoft) to SolarWinds, achieving minimal
+disruption and increased monitoring coverage by 40%.
+ Developed custom automation scripts (PowerShell, Python, SQL) for alerting, log analysis, and system checks,
+reducing manual workload and improving response efficiency.
+Page 1 of 2
+ Integrated monitoring tools with ServiceNow and Splunk for seamless incident and problem management
+workflows.
+ Reduced & Fine-tuned Alerting on the basis of Analysis with past trends. Incident count was reduced from 10000
+to 6500 tickets per month.
+ Configured monitoring for applications (Oracle, SQL, IIS, Citrix, Exchange), services, URLs, logs, and Active
+Directory, ensuring end-to-end visibility.
+ Managed NetScout (nGeniusONE & nGeniusPulse) for network traffic monitoring and troubleshooting, improving
+root-cause analysis of performance issues.
+ Built dashboards and KPI reports for leadership, providing actionable insights for IT operations and capacity
+planning.
+ Provided L2/L3 support and led on-call troubleshooting in 24/7 production environments, coordinating with
+global teams.
+ Drafted HLD, LLD, and technical documentation for SolarWinds and monitoring solutions to support operational
+excellence.
+ Supported data center modernization and cloud adoption initiatives (Azure, AWS) and gained exposure to
+containers (Docker, Kubernetes) and CI/CD pipelines (GitLab, Jenkins – basic).
+ Acted as team lead in multiple monitoring projects, mentoring junior engineers and ensuring adherence to ITIL
+and Agile practices.
+Certifications:
+ 2xSolarWinds Certified Professional – SAM (Certificate No: 2432, Expiration Date: May 2025 and Certificate No:
+SAM2491, Expiration Date: October 2026)
+ SolarWinds Certified Professional – NPM (Certificate No: 3575, Expiration Date: May 2026)
+ SolarWinds Certified Professional – Architecture and Design (Certificate No: ARCH2205, Expiration Date: June
+2026)
+ SolarWinds Certified Professional – Database Performance Analyzer – DPA (Certificate No: DPA2049, Expiration
+Date: Feb 2027)
+ Completed Certification for Microsoft Certified: Azure Fundamentals (Certificate No: H939-1612)
+Education
+Master’s in Computer Applications (M.C.A.), University of Jammu, Jammu Bachelor’s in Computer Applications (B.C.A.), G.G.M. Science College, Jammu 2016 – 2019 2013 – 2016 8.92 CGPA
+74.85%
+_________________________________________________________________________________________________
+Awards:
+ Honoured by the Hon´ble President of India, Sh. Ram Nath Kovind with President Award
+ Honoured by the Hon’ble Minister of Youth Affairs and Sports, Government of India, Sh. Anurag Thakur with the
+prestigious National Youth Award.
+ Received 5 On The Spot Awards, Best Team Award, Applause Award, Technical Excellence Award, Social
+Responsiveness Award in TCS.
+ 1st Nordics HOPE Awards winner.
+Soft Skills
+ Problem-Solving, Incident Management, Team Leadership, Adaptability, Communication, Collaborative.
+Other Details:
+ Languages: English, Hindi, Dogri, Kashmiri, Swedish (Basic)
+ Work Permit Sponsorship is not required | Availability to Join: ASAP |Open to Relocation.
+https://www.linkedin.com/in/vikas-pandita-6023bbab/
+Page 2 of 2

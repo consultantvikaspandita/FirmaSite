@@ -35,6 +35,13 @@ export function Header() {
               Services
             </button>
             <button
+              onClick={() => window.location.hash = 'experience'}
+              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+              data-testid="link-experience"
+            >
+              Experience
+            </button>
+            <button
               onClick={() => scrollToSection("contact")}
               className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
               data-testid="link-contact"
